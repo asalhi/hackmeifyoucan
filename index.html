@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تحدي المدرسة العلمية التكنولوجية</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cyber-bg"></div>
+  <section id="studentGate" class="student-gate">
+    <div class="student-gate-card p-4">
+      <h2 class="h4 fw-bold mb-2">تحدي المدرسة العلمية التكنولوجية</h2>
+      <p class="gate-description mb-3">قبل البدء، أدخل بيانات الطالب.</p>
+      <form id="studentForm" class="d-grid gap-3">
+        <div>
+          <label for="studentName" class="form-label">اسم الطالب</label>
+          <input id="studentName" type="text" class="form-control" placeholder="مثال: أحمد خالد" required />
+        </div>
+        <div>
+          <label for="studentGrade" class="form-label">الصف</label>
+          <select id="studentGrade" class="form-select" required>
+            <option value="">اختر الصف...</option>
+            <option value="تاسع أ">تاسع أ</option>
+            <option value="تاسع ب">تاسع ب</option>
+            <option value="تاسع ج">تاسع ج</option>
+          </select>
+        </div>
+        <button id="startBtn" type="submit" class="btn btn-warning fw-bold">بدء التحدي</button>
+      </form>
+      <div id="studentSaveStatus" class="small text-light-emphasis mt-3"></div>
+    </div>
+  </section>
+
+  <main class="container py-4 py-md-5">
+    <section class="hero-card p-4 p-md-5 mb-4">
+      <div class="row align-items-center g-4">
+        <div class="col-md-8">
+          <h1 class="display-6 fw-bold mb-3">تحدي المدرسة العلمية التكنولوجية</h1>
+          <p class="lead mb-2">
+            أنت ضمن فريق الحماية الرقمي: <span class="text-warning">ليث</span> و
+            <span class="text-warning">ريم</span>. أمامك 10 مراحل لحماية المدينة الرقمية من اختراق كبير.
+          </p>
+          <p class="challenge-description mb-0">
+            ألغاز مناسبة لطلاب الصف التاسع، ومع كل حل تنتقل مباشرة إلى المرحلة التالية حتى فتح القفل النهائي.
+          </p>
+        </div>
+        <div class="col-md-4">
+          <div class="avatar-panel p-3">
+            <div class="row g-3">
+              <div class="col-6 text-center">
+                <div class="avatar-wrap mx-auto mb-2">
+                  <svg class="avatar-svg" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Avatar Lyth">
+                    <defs>
+                      <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#1dd3b0" />
+                        <stop offset="100%" stop-color="#3aa3ff" />
+                      </linearGradient>
+                    </defs>
+                    <circle cx="90" cy="90" r="82" fill="#0d1b2a" />
+                    <circle cx="90" cy="90" r="68" fill="url(#g1)" opacity="0.18" />
+                    <circle cx="90" cy="72" r="26" fill="#87f9ff" />
+                    <path d="M53 142c8-19 21-30 37-30s29 11 37 30" fill="#87f9ff" />
+                    <rect x="58" y="63" rx="6" ry="6" width="24" height="10" fill="#0d1b2a"/>
+                    <rect x="98" y="63" rx="6" ry="6" width="24" height="10" fill="#0d1b2a"/>
+                    <path d="M82 68h16" stroke="#0d1b2a" stroke-width="3"/>
+                  </svg>
+                </div>
+                <h2 class="h6 mb-0">ليث</h2>
+                <small class="text-light-emphasis">محلل التهديدات</small>
+              </div>
+              <div class="col-6 text-center">
+                <div class="avatar-wrap alt mx-auto mb-2">
+                  <svg class="avatar-svg" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Avatar Reem">
+                    <defs>
+                      <linearGradient id="g2" x1="100%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#ffcf5a" />
+                        <stop offset="100%" stop-color="#3aa3ff" />
+                      </linearGradient>
+                    </defs>
+                    <circle cx="90" cy="90" r="82" fill="#0d1b2a" />
+                    <circle cx="90" cy="90" r="68" fill="url(#g2)" opacity="0.18" />
+                    <circle cx="90" cy="72" r="26" fill="#f2f1ff" />
+                    <path d="M53 142c8-19 21-30 37-30s29 11 37 30" fill="#f2f1ff" />
+                    <circle cx="70" cy="68" r="5" fill="#0d1b2a"/>
+                    <circle cx="110" cy="68" r="5" fill="#0d1b2a"/>
+                    <path d="M77 85c6 7 20 7 26 0" stroke="#0d1b2a" stroke-width="3" fill="none" />
+                  </svg>
+                </div>
+                <h2 class="h6 mb-0">ريم</h2>
+                <small class="text-light-emphasis">خبيرة التشفير</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="game-card p-4 p-md-5">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+        <div>
+          <h2 class="h4 fw-bold mb-1">لوحة التحدي</h2>
+          <p class="mb-0 text-light-emphasis">حل كل مستوى للوصول إلى كلمة الأمان النهائية.</p>
+          <p id="studentBadge" class="mb-0 small text-info-emphasis"></p>
+        </div>
+        <button id="resetBtn" class="btn btn-outline-warning">
+          <i class="bi bi-arrow-clockwise"></i> إعادة اللعب
+        </button>
+      </div>
+
+      <div class="mb-3">
+        <div class="d-flex justify-content-between mb-2">
+          <span class="fw-semibold">التقدم</span>
+          <span id="progressText">1 / 10</span>
+        </div>
+        <div class="progress progress-dark" role="progressbar" aria-label="Game progress">
+          <div id="progressBar" class="progress-bar progress-bar-striped progress-bar-animated"></div>
+        </div>
+      </div>
+
+      <div id="levelCard" class="level-card p-4 mt-4">
+        <div class="d-flex align-items-start gap-3 mb-3">
+          <span class="badge text-bg-info fs-6" id="levelBadge">المستوى 1</span>
+          <div>
+            <h3 id="levelTitle" class="h5 mb-1"></h3>
+            <p id="levelStory" class="mb-0 level-story-highlight"></p>
+          </div>
+        </div>
+
+        <div id="levelMeta" class="level-meta mb-3"></div>
+        <div id="didYouKnow" class="did-you-know mb-3"></div>
+
+        <p id="levelQuestion" class="question-text"></p>
+
+        <div id="puzzleArea" class="puzzle-area mb-3"></div>
+
+        <div id="choicesContainer" class="d-grid gap-2 mb-3"></div>
+
+        <div class="mb-3">
+          <label for="answerInput" class="form-label">الإجابة / كلمة المرور</label>
+          <input id="answerInput" type="text" class="form-control form-control-lg" placeholder="اكتب الإجابة هنا..." autocomplete="off" />
+        </div>
+
+        <div class="d-flex flex-wrap gap-2">
+          <button id="checkBtn" class="btn btn-success btn-lg">
+            <i class="bi bi-shield-check"></i> تحقق من الإجابة
+          </button>
+          <button id="hintBtn" class="btn btn-outline-info btn-lg">
+            <i class="bi bi-lightbulb"></i> تلميح
+          </button>
+        </div>
+        <p id="hintStatus" class="small text-light-emphasis mt-2 mb-0"></p>
+
+        <div id="feedback" class="feedback-box mt-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
